@@ -1,0 +1,27 @@
+{
+  "name": "siyuan-two-pane-filetree",
+  "author": "QuanlongCS",
+  "url": "https://github.com/QuanlongCS/siyuan-two-pane-filetree",
+  "version": "0.1.0",
+  "license": "MIT",
+  "minAppVersion": "3.8.8",
+  "backends": ["all"],
+  "frontends": ["desktop", "browser-desktop"],
+  "disabledInPublish": true,
+  "publish": {
+    "resources": [],
+    "data": []
+  },
+  "displayName": {
+    "default": "Two-pane File Tree",
+    "zh-CN": "双栏文件树"
+  },
+  "description": {
+    "default": "Browse folders and their documents in two panes.",
+    "zh-CN": "在两个并列栏中浏览文件夹和文档。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  }
+}
